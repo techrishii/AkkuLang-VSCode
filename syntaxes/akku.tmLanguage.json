@@ -19,7 +19,7 @@
             "match": "\\b[0-9]+(\\.[0-9]+)?\\b"
         },
         {
-            "name": "variable.other.akku",
+            "name": "variable.other.akku.custom",
             "match": "\\b[a-zA-Z_][a-zA-Z0-9_]*\\b"
         }
     ]

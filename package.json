@@ -1,8 +1,13 @@
 {
+    "main": "./extension.js",
+    "activationEvents": [
+        "onCommand:akkulang.applySyntaxColors",
+        "onCommand:akkulang.removeSyntaxColors"
+    ],
     "name": "akkulang",
     "displayName": "AkkuLang",
     "description": "Official syntax highlighting support for the AkkuLang programming language.",
-    "version": "1.0.0",
+    "version": "1.2.0",
     "publisher": "techrishii",
     "engines": {
         "vscode": "^1.80.0"
@@ -22,6 +27,16 @@
         "theme": "dark"
     },
     "contributes": {
+        "commands": [
+            {
+                "command": "akkulang.applySyntaxColors",
+                "title": "AkkuLang: Apply Syntax Colors"
+            },
+            {
+                "command": "akkulang.removeSyntaxColors",
+                "title": "AkkuLang: Remove Syntax Colors"
+            }
+        ],
         "languages": [
             {
                 "id": "akku",
