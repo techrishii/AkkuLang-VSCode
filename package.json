@@ -1,0 +1,49 @@
+{
+    "name": "akkulang",
+    "displayName": "AkkuLang",
+    "description": "Official syntax highlighting support for the AkkuLang programming language.",
+    "version": "1.0.0",
+    "publisher": "techrishii",
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "categories": [
+        "Programming Languages"
+    ],
+    "keywords": [
+        "AkkuLang",
+        "Akku",
+        "programming language",
+        "syntax highlighting"
+    ],
+    "icon": "images/icon.png",
+    "galleryBanner": {
+        "color": "#171717",
+        "theme": "dark"
+    },
+    "contributes": {
+        "languages": [
+            {
+                "id": "akku",
+                "aliases": [
+                    "AkkuLang",
+                    "akku"
+                ],
+                "extensions": [
+                    ".akku"
+                ]
+            }
+        ],
+        "grammars": [
+            {
+                "language": "akku",
+                "scopeName": "source.akku",
+                "path": "./syntaxes/akku.tmLanguage.json"
+            }
+        ]
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/techrishii/AkkuLang-VSCode.git"
+    }
+}
